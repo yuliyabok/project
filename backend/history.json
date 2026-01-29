@@ -1,0 +1,5149 @@
+[
+  {
+    "timestamp": "2026-01-25T21:07:09.698632",
+    "image": "-2023-03-06-121618_png_jpg.rf.ed06d8ba84913599208cb6e1f39e354b.jpg",
+    "stats": {
+      "total_motorcycles": 0,
+      "in_buslane": 0,
+      "detections": []
+    }
+  },
+  {
+    "timestamp": "2026-01-25T21:07:20.120673",
+    "image": "-2023-03-07-174620_png_jpg.rf.08854d7a1a93ebfc38c7c9388baf5f24.jpg",
+    "stats": {
+      "total_motorcycles": 0,
+      "in_buslane": 0,
+      "detections": []
+    }
+  },
+  {
+    "timestamp": "2026-01-25T21:07:31.222332",
+    "image": "-2023-03-07-174620_png_jpg.rf.08854d7a1a93ebfc38c7c9388baf5f24.jpg",
+    "stats": {
+      "total_motorcycles": 0,
+      "in_buslane": 0,
+      "detections": []
+    }
+  },
+  {
+    "timestamp": "2026-01-25T21:07:40.924738",
+    "image": "IMG1022fW-49-_jpg.rf.707fdacc206fe68144d811cb119004af.jpg",
+    "stats": {
+      "total_motorcycles": 0,
+      "in_buslane": 0,
+      "detections": []
+    }
+  },
+  {
+    "timestamp": "2026-01-25T21:08:08.600147",
+    "image": "IMG1022fW-75-_jpg.rf.5a628a84dacd598f5eda27618a91fe35.jpg",
+    "stats": {
+      "total_motorcycles": 0,
+      "in_buslane": 0,
+      "detections": []
+    }
+  },
+  {
+    "timestamp": "2026-01-25T21:08:43.958883",
+    "image": "-2023-03-07-174428_png_jpg.rf.b8a93068a1adc03e67e605e11cb4eb93.jpg",
+    "stats": {
+      "total_motorcycles": 0,
+      "in_buslane": 0,
+      "detections": []
+    }
+  },
+  {
+    "timestamp": "2026-01-25T21:09:58.713914",
+    "image": "-2023-03-07-175712_png_jpg.rf.32d2aa407bd51e8b0dcdbbc08eb70476.jpg",
+    "stats": {
+      "total_motorcycles": 0,
+      "in_buslane": 0,
+      "detections": []
+    }
+  },
+  {
+    "timestamp": "2026-01-25T22:40:23.538129",
+    "image": "-2023-03-07-175712_png_jpg.rf.32d2aa407bd51e8b0dcdbbc08eb70476.jpg",
+    "stats": {
+      "total_motorcycles": 0,
+      "in_buslane": 0,
+      "detections": []
+    }
+  },
+  {
+    "timestamp": "2026-01-25T22:40:37.262257",
+    "image": "-2023-03-06-123154_png_jpg.rf.9b1ff5e78f8f30bc95dcbb35d56510d7.jpg",
+    "stats": {
+      "total_motorcycles": 0,
+      "in_buslane": 0,
+      "detections": []
+    }
+  },
+  {
+    "timestamp": "2026-01-25T22:42:09.521639",
+    "image": "-2023-03-07-180744_png_jpg.rf.6a8c1c83260b7ff32f4ac33c7e37c7a2.jpg",
+    "stats": {
+      "total_motorcycles": 0,
+      "in_buslane": 0,
+      "detections": []
+    }
+  },
+  {
+    "timestamp": "2026-01-26T18:51:03.734479",
+    "image": "IMG1022fW-2-_jpg.rf.303decb020d0711c4941cbc5f8b2cd3d.jpg",
+    "stats": {
+      "total_motorcycles": 1,
+      "in_buslane": 1,
+      "violation": true,
+      "detections": [
+        {
+          "bbox": [
+            333,
+            346,
+            384,
+            389
+          ],
+          "conf": 0.624374270439148,
+          "center": [
+            358,
+            367
+          ],
+          "in_buslane": true
+        }
+      ]
+    }
+  },
+  {
+    "timestamp": "2026-01-26T18:51:48.614751",
+    "image": "30949-383991398_tiny.mp4",
+    "stats": {
+      "total_frames": 462,
+      "total_motorcycles": 2,
+      "in_buslane": 2,
+      "violation": true
+    }
+  },
+  {
+    "timestamp": "2026-01-26T20:13:17.208805",
+    "image": "image-237-_jpg.rf.6053a15f49c9a14363a8de73ca167eef.jpg",
+    "stats": {
+      "total_motorcycles": 3,
+      "in_buslane": 3,
+      "violation": true,
+      "detections": [
+        {
+          "bbox": [
+            278,
+            240,
+            438,
+            318
+          ],
+          "conf": 0.7199854254722595,
+          "center": [
+            358,
+            279
+          ],
+          "in_buslane": true
+        },
+        {
+          "bbox": [
+            595,
+            232,
+            639,
+            271
+          ],
+          "conf": 0.4412035346031189,
+          "center": [
+            617,
+            251
+          ],
+          "in_buslane": true
+        },
+        {
+          "bbox": [
+            244,
+            238,
+            280,
+            285
+          ],
+          "conf": 0.3121466040611267,
+          "center": [
+            262,
+            261
+          ],
+          "in_buslane": true
+        }
+      ]
+    }
+  },
+  {
+    "timestamp": "2026-01-26T20:28:54.185138",
+    "image": "60fcf2bc232dde773e31b132c805a22d.jpg",
+    "stats": {
+      "total_motorcycles": 7,
+      "in_buslane": 7,
+      "violation": true,
+      "detections": [
+        {
+          "bbox": [
+            992,
+            798,
+            1169,
+            1058
+          ],
+          "conf": 0.6524456739425659,
+          "center": [
+            1080,
+            928
+          ],
+          "in_buslane": true
+        },
+        {
+          "bbox": [
+            261,
+            1102,
+            488,
+            1408
+          ],
+          "conf": 0.6454260945320129,
+          "center": [
+            374,
+            1255
+          ],
+          "in_buslane": true
+        },
+        {
+          "bbox": [
+            1991,
+            542,
+            2130,
+            729
+          ],
+          "conf": 0.6117162704467773,
+          "center": [
+            2060,
+            635
+          ],
+          "in_buslane": true
+        },
+        {
+          "bbox": [
+            2406,
+            135,
+            2524,
+            314
+          ],
+          "conf": 0.581686794757843,
+          "center": [
+            2465,
+            224
+          ],
+          "in_buslane": true
+        },
+        {
+          "bbox": [
+            1628,
+            792,
+            1820,
+            1040
+          ],
+          "conf": 0.5805741548538208,
+          "center": [
+            1724,
+            916
+          ],
+          "in_buslane": true
+        },
+        {
+          "bbox": [
+            2248,
+            132,
+            2324,
+            267
+          ],
+          "conf": 0.4924888014793396,
+          "center": [
+            2286,
+            199
+          ],
+          "in_buslane": true
+        },
+        {
+          "bbox": [
+            1893,
+            334,
+            2052,
+            539
+          ],
+          "conf": 0.4834112226963043,
+          "center": [
+            1972,
+            436
+          ],
+          "in_buslane": true
+        }
+      ]
+    }
+  },
+  {
+    "timestamp": "2026-01-26T20:40:00.721278",
+    "image": "60fcf2bc232dde773e31b132c805a22d.jpg",
+    "stats": {
+      "total_motorcycles": 7,
+      "in_buslane": 7,
+      "violation": true,
+      "detections": [
+        {
+          "bbox": [
+            992,
+            798,
+            1169,
+            1058
+          ],
+          "conf": 0.6524456739425659,
+          "center": [
+            1080,
+            928
+          ],
+          "in_buslane": true
+        },
+        {
+          "bbox": [
+            261,
+            1102,
+            488,
+            1408
+          ],
+          "conf": 0.6454260945320129,
+          "center": [
+            374,
+            1255
+          ],
+          "in_buslane": true
+        },
+        {
+          "bbox": [
+            1991,
+            542,
+            2130,
+            729
+          ],
+          "conf": 0.6117162704467773,
+          "center": [
+            2060,
+            635
+          ],
+          "in_buslane": true
+        },
+        {
+          "bbox": [
+            2406,
+            135,
+            2524,
+            314
+          ],
+          "conf": 0.581686794757843,
+          "center": [
+            2465,
+            224
+          ],
+          "in_buslane": true
+        },
+        {
+          "bbox": [
+            1628,
+            792,
+            1820,
+            1040
+          ],
+          "conf": 0.5805741548538208,
+          "center": [
+            1724,
+            916
+          ],
+          "in_buslane": true
+        },
+        {
+          "bbox": [
+            2248,
+            132,
+            2324,
+            267
+          ],
+          "conf": 0.4924888014793396,
+          "center": [
+            2286,
+            199
+          ],
+          "in_buslane": true
+        },
+        {
+          "bbox": [
+            1893,
+            334,
+            2052,
+            539
+          ],
+          "conf": 0.4834112226963043,
+          "center": [
+            1972,
+            436
+          ],
+          "in_buslane": true
+        }
+      ],
+      "polygon": [
+        [
+          0,
+          0
+        ],
+        [
+          2870,
+          0
+        ],
+        [
+          2870,
+          1614
+        ],
+        [
+          0,
+          1614
+        ]
+      ],
+      "image_width": 2871,
+      "image_height": 1615,
+      "image_name": "60fcf2bc232dde773e31b132c805a22d.jpg"
+    }
+  },
+  {
+    "timestamp": "2026-01-26T20:40:28.040933",
+    "image": "60fcf2bc232dde773e31b132c805a22d.jpg",
+    "stats": {
+      "total_motorcycles": 7,
+      "in_buslane": 5,
+      "violation": true,
+      "detections": [
+        {
+          "bbox": [
+            992,
+            798,
+            1169,
+            1058
+          ],
+          "conf": 0.6524456739425659,
+          "center": [
+            1080,
+            928
+          ],
+          "in_buslane": true
+        },
+        {
+          "bbox": [
+            261,
+            1102,
+            488,
+            1408
+          ],
+          "conf": 0.6454260945320129,
+          "center": [
+            374,
+            1255
+          ],
+          "in_buslane": true
+        },
+        {
+          "bbox": [
+            1991,
+            542,
+            2130,
+            729
+          ],
+          "conf": 0.6117162704467773,
+          "center": [
+            2060,
+            635
+          ],
+          "in_buslane": false
+        },
+        {
+          "bbox": [
+            2406,
+            135,
+            2524,
+            314
+          ],
+          "conf": 0.581686794757843,
+          "center": [
+            2465,
+            224
+          ],
+          "in_buslane": true
+        },
+        {
+          "bbox": [
+            1628,
+            792,
+            1820,
+            1040
+          ],
+          "conf": 0.5805741548538208,
+          "center": [
+            1724,
+            916
+          ],
+          "in_buslane": false
+        },
+        {
+          "bbox": [
+            2248,
+            132,
+            2324,
+            267
+          ],
+          "conf": 0.4924888014793396,
+          "center": [
+            2286,
+            199
+          ],
+          "in_buslane": true
+        },
+        {
+          "bbox": [
+            1893,
+            334,
+            2052,
+            539
+          ],
+          "conf": 0.4834112226963043,
+          "center": [
+            1972,
+            436
+          ],
+          "in_buslane": true
+        }
+      ],
+      "polygon": [
+        [
+          45,
+          1320
+        ],
+        [
+          2207,
+          6
+        ],
+        [
+          2574,
+          289
+        ],
+        [
+          435,
+          1450
+        ]
+      ],
+      "image_width": 2871,
+      "image_height": 1615,
+      "image_name": "60fcf2bc232dde773e31b132c805a22d.jpg"
+    }
+  },
+  {
+    "timestamp": "2026-01-26T20:42:51.469646",
+    "image": "60fcf2bc232dde773e31b132c805a22d.jpg",
+    "stats": {
+      "total_motorcycles": 7,
+      "in_buslane": 5,
+      "violation": true,
+      "detections": [
+        {
+          "bbox": [
+            992,
+            798,
+            1169,
+            1058
+          ],
+          "conf": 0.6524456739425659,
+          "center": [
+            1080,
+            928
+          ],
+          "in_buslane": true
+        },
+        {
+          "bbox": [
+            261,
+            1102,
+            488,
+            1408
+          ],
+          "conf": 0.6454260945320129,
+          "center": [
+            374,
+            1255
+          ],
+          "in_buslane": true
+        },
+        {
+          "bbox": [
+            1991,
+            542,
+            2130,
+            729
+          ],
+          "conf": 0.6117162704467773,
+          "center": [
+            2060,
+            635
+          ],
+          "in_buslane": false
+        },
+        {
+          "bbox": [
+            2406,
+            135,
+            2524,
+            314
+          ],
+          "conf": 0.581686794757843,
+          "center": [
+            2465,
+            224
+          ],
+          "in_buslane": true
+        },
+        {
+          "bbox": [
+            1628,
+            792,
+            1820,
+            1040
+          ],
+          "conf": 0.5805741548538208,
+          "center": [
+            1724,
+            916
+          ],
+          "in_buslane": false
+        },
+        {
+          "bbox": [
+            2248,
+            132,
+            2324,
+            267
+          ],
+          "conf": 0.4924888014793396,
+          "center": [
+            2286,
+            199
+          ],
+          "in_buslane": true
+        },
+        {
+          "bbox": [
+            1893,
+            334,
+            2052,
+            539
+          ],
+          "conf": 0.4834112226963043,
+          "center": [
+            1972,
+            436
+          ],
+          "in_buslane": true
+        }
+      ],
+      "polygon": [
+        [
+          45,
+          1320
+        ],
+        [
+          2207,
+          6
+        ],
+        [
+          2574,
+          289
+        ],
+        [
+          435,
+          1450
+        ]
+      ],
+      "image_width": 2871,
+      "image_height": 1615,
+      "image_name": "60fcf2bc232dde773e31b132c805a22d.jpg"
+    }
+  },
+  {
+    "timestamp": "2026-01-26T21:00:31.717499",
+    "image": "60fcf2bc232dde773e31b132c805a22d.jpg",
+    "stats": {
+      "total_motorcycles": 7,
+      "in_buslane": 5,
+      "violation": true,
+      "detections": [
+        {
+          "bbox": [
+            992,
+            798,
+            1169,
+            1058
+          ],
+          "conf": 0.6524456739425659,
+          "center": [
+            1080,
+            928
+          ],
+          "in_buslane": true
+        },
+        {
+          "bbox": [
+            261,
+            1102,
+            488,
+            1408
+          ],
+          "conf": 0.6454260945320129,
+          "center": [
+            374,
+            1255
+          ],
+          "in_buslane": true
+        },
+        {
+          "bbox": [
+            1991,
+            542,
+            2130,
+            729
+          ],
+          "conf": 0.6117162704467773,
+          "center": [
+            2060,
+            635
+          ],
+          "in_buslane": false
+        },
+        {
+          "bbox": [
+            2406,
+            135,
+            2524,
+            314
+          ],
+          "conf": 0.581686794757843,
+          "center": [
+            2465,
+            224
+          ],
+          "in_buslane": true
+        },
+        {
+          "bbox": [
+            1628,
+            792,
+            1820,
+            1040
+          ],
+          "conf": 0.5805741548538208,
+          "center": [
+            1724,
+            916
+          ],
+          "in_buslane": false
+        },
+        {
+          "bbox": [
+            2248,
+            132,
+            2324,
+            267
+          ],
+          "conf": 0.4924888014793396,
+          "center": [
+            2286,
+            199
+          ],
+          "in_buslane": true
+        },
+        {
+          "bbox": [
+            1893,
+            334,
+            2052,
+            539
+          ],
+          "conf": 0.4834112226963043,
+          "center": [
+            1972,
+            436
+          ],
+          "in_buslane": true
+        }
+      ],
+      "polygon": [
+        [
+          45,
+          1320
+        ],
+        [
+          2207,
+          6
+        ],
+        [
+          2574,
+          289
+        ],
+        [
+          435,
+          1450
+        ]
+      ],
+      "image_width": 2871,
+      "image_height": 1615,
+      "image_name": "60fcf2bc232dde773e31b132c805a22d.jpg"
+    }
+  },
+  {
+    "timestamp": "2026-01-26T21:00:48.961424",
+    "image": "60fcf2bc232dde773e31b132c805a22d.jpg",
+    "stats": {
+      "total_motorcycles": 7,
+      "in_buslane": 5,
+      "violation": true,
+      "detections": [
+        {
+          "bbox": [
+            992,
+            798,
+            1169,
+            1058
+          ],
+          "conf": 0.6524456739425659,
+          "center": [
+            1080,
+            928
+          ],
+          "in_buslane": true
+        },
+        {
+          "bbox": [
+            261,
+            1102,
+            488,
+            1408
+          ],
+          "conf": 0.6454260945320129,
+          "center": [
+            374,
+            1255
+          ],
+          "in_buslane": true
+        },
+        {
+          "bbox": [
+            1991,
+            542,
+            2130,
+            729
+          ],
+          "conf": 0.6117162704467773,
+          "center": [
+            2060,
+            635
+          ],
+          "in_buslane": false
+        },
+        {
+          "bbox": [
+            2406,
+            135,
+            2524,
+            314
+          ],
+          "conf": 0.581686794757843,
+          "center": [
+            2465,
+            224
+          ],
+          "in_buslane": true
+        },
+        {
+          "bbox": [
+            1628,
+            792,
+            1820,
+            1040
+          ],
+          "conf": 0.5805741548538208,
+          "center": [
+            1724,
+            916
+          ],
+          "in_buslane": false
+        },
+        {
+          "bbox": [
+            2248,
+            132,
+            2324,
+            267
+          ],
+          "conf": 0.4924888014793396,
+          "center": [
+            2286,
+            199
+          ],
+          "in_buslane": true
+        },
+        {
+          "bbox": [
+            1893,
+            334,
+            2052,
+            539
+          ],
+          "conf": 0.4834112226963043,
+          "center": [
+            1972,
+            436
+          ],
+          "in_buslane": true
+        }
+      ],
+      "polygon": [
+        [
+          45,
+          1320
+        ],
+        [
+          2207,
+          6
+        ],
+        [
+          2574,
+          289
+        ],
+        [
+          435,
+          1450
+        ]
+      ],
+      "image_width": 2871,
+      "image_height": 1615,
+      "image_name": "60fcf2bc232dde773e31b132c805a22d.jpg"
+    }
+  },
+  {
+    "timestamp": "2026-01-26T21:01:49.060676",
+    "image": "60fcf2bc232dde773e31b132c805a22d.jpg",
+    "stats": {
+      "total_motorcycles": 7,
+      "in_buslane": 6,
+      "violation": true,
+      "detections": [
+        {
+          "bbox": [
+            992,
+            798,
+            1169,
+            1058
+          ],
+          "conf": 0.6524456739425659,
+          "center": [
+            1080,
+            928
+          ],
+          "in_buslane": true
+        },
+        {
+          "bbox": [
+            261,
+            1102,
+            488,
+            1408
+          ],
+          "conf": 0.6454260945320129,
+          "center": [
+            374,
+            1255
+          ],
+          "in_buslane": false
+        },
+        {
+          "bbox": [
+            1991,
+            542,
+            2130,
+            729
+          ],
+          "conf": 0.6117162704467773,
+          "center": [
+            2060,
+            635
+          ],
+          "in_buslane": true
+        },
+        {
+          "bbox": [
+            2406,
+            135,
+            2524,
+            314
+          ],
+          "conf": 0.581686794757843,
+          "center": [
+            2465,
+            224
+          ],
+          "in_buslane": true
+        },
+        {
+          "bbox": [
+            1628,
+            792,
+            1820,
+            1040
+          ],
+          "conf": 0.5805741548538208,
+          "center": [
+            1724,
+            916
+          ],
+          "in_buslane": true
+        },
+        {
+          "bbox": [
+            2248,
+            132,
+            2324,
+            267
+          ],
+          "conf": 0.4924888014793396,
+          "center": [
+            2286,
+            199
+          ],
+          "in_buslane": true
+        },
+        {
+          "bbox": [
+            1893,
+            334,
+            2052,
+            539
+          ],
+          "conf": 0.4834112226963043,
+          "center": [
+            1972,
+            436
+          ],
+          "in_buslane": true
+        }
+      ],
+      "polygon": [
+        [
+          2164,
+          283
+        ],
+        [
+          2194,
+          0
+        ],
+        [
+          2566,
+          0
+        ],
+        [
+          2625,
+          259
+        ],
+        [
+          1981,
+          890
+        ],
+        [
+          1260,
+          1362
+        ],
+        [
+          770,
+          1615
+        ],
+        [
+          0,
+          1497
+        ]
+      ],
+      "image_width": 2871,
+      "image_height": 1615,
+      "image_name": "60fcf2bc232dde773e31b132c805a22d.jpg"
+    }
+  },
+  {
+    "timestamp": "2026-01-26T21:06:20.636658",
+    "image": "60fcf2bc232dde773e31b132c805a22d.jpg",
+    "stats": {
+      "total_motorcycles": 7,
+      "in_buslane": 6,
+      "violation": true,
+      "detections": [
+        {
+          "bbox": [
+            992,
+            798,
+            1169,
+            1058
+          ],
+          "conf": 0.6524456739425659,
+          "center": [
+            1080,
+            928
+          ],
+          "in_buslane": true
+        },
+        {
+          "bbox": [
+            261,
+            1102,
+            488,
+            1408
+          ],
+          "conf": 0.6454260945320129,
+          "center": [
+            374,
+            1255
+          ],
+          "in_buslane": false
+        },
+        {
+          "bbox": [
+            1991,
+            542,
+            2130,
+            729
+          ],
+          "conf": 0.6117162704467773,
+          "center": [
+            2060,
+            635
+          ],
+          "in_buslane": true
+        },
+        {
+          "bbox": [
+            2406,
+            135,
+            2524,
+            314
+          ],
+          "conf": 0.581686794757843,
+          "center": [
+            2465,
+            224
+          ],
+          "in_buslane": true
+        },
+        {
+          "bbox": [
+            1628,
+            792,
+            1820,
+            1040
+          ],
+          "conf": 0.5805741548538208,
+          "center": [
+            1724,
+            916
+          ],
+          "in_buslane": true
+        },
+        {
+          "bbox": [
+            2248,
+            132,
+            2324,
+            267
+          ],
+          "conf": 0.4924888014793396,
+          "center": [
+            2286,
+            199
+          ],
+          "in_buslane": true
+        },
+        {
+          "bbox": [
+            1893,
+            334,
+            2052,
+            539
+          ],
+          "conf": 0.4834112226963043,
+          "center": [
+            1972,
+            436
+          ],
+          "in_buslane": true
+        }
+      ],
+      "polygon": [
+        [
+          2164,
+          283
+        ],
+        [
+          2194,
+          0
+        ],
+        [
+          2566,
+          0
+        ],
+        [
+          2625,
+          259
+        ],
+        [
+          1981,
+          890
+        ],
+        [
+          1260,
+          1362
+        ],
+        [
+          770,
+          1615
+        ],
+        [
+          0,
+          1497
+        ]
+      ],
+      "image_width": 2871,
+      "image_height": 1615,
+      "image_name": "60fcf2bc232dde773e31b132c805a22d.jpg"
+    }
+  },
+  {
+    "timestamp": "2026-01-26T21:06:26.496762",
+    "image": "60fcf2bc232dde773e31b132c805a22d.jpg",
+    "stats": {
+      "total_motorcycles": 7,
+      "in_buslane": 6,
+      "violation": true,
+      "detections": [
+        {
+          "bbox": [
+            992,
+            798,
+            1169,
+            1058
+          ],
+          "conf": 0.6524456739425659,
+          "center": [
+            1080,
+            928
+          ],
+          "in_buslane": true
+        },
+        {
+          "bbox": [
+            261,
+            1102,
+            488,
+            1408
+          ],
+          "conf": 0.6454260945320129,
+          "center": [
+            374,
+            1255
+          ],
+          "in_buslane": false
+        },
+        {
+          "bbox": [
+            1991,
+            542,
+            2130,
+            729
+          ],
+          "conf": 0.6117162704467773,
+          "center": [
+            2060,
+            635
+          ],
+          "in_buslane": true
+        },
+        {
+          "bbox": [
+            2406,
+            135,
+            2524,
+            314
+          ],
+          "conf": 0.581686794757843,
+          "center": [
+            2465,
+            224
+          ],
+          "in_buslane": true
+        },
+        {
+          "bbox": [
+            1628,
+            792,
+            1820,
+            1040
+          ],
+          "conf": 0.5805741548538208,
+          "center": [
+            1724,
+            916
+          ],
+          "in_buslane": true
+        },
+        {
+          "bbox": [
+            2248,
+            132,
+            2324,
+            267
+          ],
+          "conf": 0.4924888014793396,
+          "center": [
+            2286,
+            199
+          ],
+          "in_buslane": true
+        },
+        {
+          "bbox": [
+            1893,
+            334,
+            2052,
+            539
+          ],
+          "conf": 0.4834112226963043,
+          "center": [
+            1972,
+            436
+          ],
+          "in_buslane": true
+        }
+      ],
+      "polygon": [
+        [
+          2164,
+          283
+        ],
+        [
+          2194,
+          0
+        ],
+        [
+          2566,
+          0
+        ],
+        [
+          2625,
+          259
+        ],
+        [
+          1981,
+          890
+        ],
+        [
+          1260,
+          1362
+        ],
+        [
+          770,
+          1615
+        ],
+        [
+          0,
+          1497
+        ]
+      ],
+      "image_width": 2871,
+      "image_height": 1615,
+      "image_name": "60fcf2bc232dde773e31b132c805a22d.jpg"
+    }
+  },
+  {
+    "timestamp": "2026-01-26T21:08:58.399791",
+    "image": "60fcf2bc232dde773e31b132c805a22d.jpg",
+    "stats": {
+      "total_motorcycles": 7,
+      "in_buslane": 7,
+      "violation": true,
+      "detections": [
+        {
+          "bbox": [
+            992,
+            798,
+            1169,
+            1058
+          ],
+          "conf": 0.6524456739425659,
+          "center": [
+            1080,
+            928
+          ],
+          "in_buslane": true
+        },
+        {
+          "bbox": [
+            261,
+            1102,
+            488,
+            1408
+          ],
+          "conf": 0.6454260945320129,
+          "center": [
+            374,
+            1255
+          ],
+          "in_buslane": true
+        },
+        {
+          "bbox": [
+            1991,
+            542,
+            2130,
+            729
+          ],
+          "conf": 0.6117162704467773,
+          "center": [
+            2060,
+            635
+          ],
+          "in_buslane": true
+        },
+        {
+          "bbox": [
+            2406,
+            135,
+            2524,
+            314
+          ],
+          "conf": 0.581686794757843,
+          "center": [
+            2465,
+            224
+          ],
+          "in_buslane": true
+        },
+        {
+          "bbox": [
+            1628,
+            792,
+            1820,
+            1040
+          ],
+          "conf": 0.5805741548538208,
+          "center": [
+            1724,
+            916
+          ],
+          "in_buslane": true
+        },
+        {
+          "bbox": [
+            2248,
+            132,
+            2324,
+            267
+          ],
+          "conf": 0.4924888014793396,
+          "center": [
+            2286,
+            199
+          ],
+          "in_buslane": true
+        },
+        {
+          "bbox": [
+            1893,
+            334,
+            2052,
+            539
+          ],
+          "conf": 0.4834112226963043,
+          "center": [
+            1972,
+            436
+          ],
+          "in_buslane": true
+        }
+      ],
+      "polygon": [
+        [
+          0,
+          0
+        ],
+        [
+          2870,
+          0
+        ],
+        [
+          2870,
+          1614
+        ],
+        [
+          0,
+          1614
+        ]
+      ],
+      "image_width": 2871,
+      "image_height": 1615,
+      "image_name": "60fcf2bc232dde773e31b132c805a22d.jpg"
+    }
+  },
+  {
+    "timestamp": "2026-01-26T21:10:01.293521",
+    "image": "60fcf2bc232dde773e31b132c805a22d.jpg",
+    "stats": {
+      "total_motorcycles": 7,
+      "in_buslane": 5,
+      "violation": true,
+      "detections": [
+        {
+          "bbox": [
+            992,
+            798,
+            1169,
+            1058
+          ],
+          "conf": 0.6524456739425659,
+          "center": [
+            1080,
+            928
+          ],
+          "in_buslane": false
+        },
+        {
+          "bbox": [
+            261,
+            1102,
+            488,
+            1408
+          ],
+          "conf": 0.6454260945320129,
+          "center": [
+            374,
+            1255
+          ],
+          "in_buslane": false
+        },
+        {
+          "bbox": [
+            1991,
+            542,
+            2130,
+            729
+          ],
+          "conf": 0.6117162704467773,
+          "center": [
+            2060,
+            635
+          ],
+          "in_buslane": true
+        },
+        {
+          "bbox": [
+            2406,
+            135,
+            2524,
+            314
+          ],
+          "conf": 0.581686794757843,
+          "center": [
+            2465,
+            224
+          ],
+          "in_buslane": true
+        },
+        {
+          "bbox": [
+            1628,
+            792,
+            1820,
+            1040
+          ],
+          "conf": 0.5805741548538208,
+          "center": [
+            1724,
+            916
+          ],
+          "in_buslane": true
+        },
+        {
+          "bbox": [
+            2248,
+            132,
+            2324,
+            267
+          ],
+          "conf": 0.4924888014793396,
+          "center": [
+            2286,
+            199
+          ],
+          "in_buslane": true
+        },
+        {
+          "bbox": [
+            1893,
+            334,
+            2052,
+            539
+          ],
+          "conf": 0.4834112226963043,
+          "center": [
+            1972,
+            436
+          ],
+          "in_buslane": true
+        }
+      ],
+      "polygon": [
+        [
+          2142,
+          265
+        ],
+        [
+          2213,
+          12
+        ],
+        [
+          2591,
+          12
+        ],
+        [
+          2621,
+          271
+        ],
+        [
+          1989,
+          919
+        ],
+        [
+          784,
+          1574
+        ],
+        [
+          0,
+          1527
+        ],
+        [
+          1168,
+          949
+        ]
+      ],
+      "image_width": 2871,
+      "image_height": 1615,
+      "image_name": "60fcf2bc232dde773e31b132c805a22d.jpg"
+    }
+  },
+  {
+    "timestamp": "2026-01-26T21:10:22.584683",
+    "image": "60fcf2bc232dde773e31b132c805a22d.jpg",
+    "stats": {
+      "total_motorcycles": 7,
+      "in_buslane": 7,
+      "violation": true,
+      "detections": [
+        {
+          "bbox": [
+            992,
+            798,
+            1169,
+            1058
+          ],
+          "conf": 0.6524456739425659,
+          "center": [
+            1080,
+            928
+          ],
+          "in_buslane": true
+        },
+        {
+          "bbox": [
+            261,
+            1102,
+            488,
+            1408
+          ],
+          "conf": 0.6454260945320129,
+          "center": [
+            374,
+            1255
+          ],
+          "in_buslane": true
+        },
+        {
+          "bbox": [
+            1991,
+            542,
+            2130,
+            729
+          ],
+          "conf": 0.6117162704467773,
+          "center": [
+            2060,
+            635
+          ],
+          "in_buslane": true
+        },
+        {
+          "bbox": [
+            2406,
+            135,
+            2524,
+            314
+          ],
+          "conf": 0.581686794757843,
+          "center": [
+            2465,
+            224
+          ],
+          "in_buslane": true
+        },
+        {
+          "bbox": [
+            1628,
+            792,
+            1820,
+            1040
+          ],
+          "conf": 0.5805741548538208,
+          "center": [
+            1724,
+            916
+          ],
+          "in_buslane": true
+        },
+        {
+          "bbox": [
+            2248,
+            132,
+            2324,
+            267
+          ],
+          "conf": 0.4924888014793396,
+          "center": [
+            2286,
+            199
+          ],
+          "in_buslane": true
+        },
+        {
+          "bbox": [
+            1893,
+            334,
+            2052,
+            539
+          ],
+          "conf": 0.4834112226963043,
+          "center": [
+            1972,
+            436
+          ],
+          "in_buslane": true
+        }
+      ],
+      "polygon": [
+        [
+          1841,
+          159
+        ],
+        [
+          1859,
+          18
+        ],
+        [
+          2591,
+          12
+        ],
+        [
+          2621,
+          271
+        ],
+        [
+          1989,
+          919
+        ],
+        [
+          784,
+          1574
+        ],
+        [
+          0,
+          1232
+        ],
+        [
+          1144,
+          660
+        ]
+      ],
+      "image_width": 2871,
+      "image_height": 1615,
+      "image_name": "60fcf2bc232dde773e31b132c805a22d.jpg"
+    }
+  },
+  {
+    "timestamp": "2026-01-26T21:11:45.699275",
+    "image": "229A1005.jpg",
+    "stats": {
+      "total_motorcycles": 2,
+      "in_buslane": 2,
+      "violation": true,
+      "detections": [
+        {
+          "bbox": [
+            705,
+            276,
+            811,
+            428
+          ],
+          "conf": 0.7594192028045654,
+          "center": [
+            758,
+            352
+          ],
+          "in_buslane": true
+        },
+        {
+          "bbox": [
+            777,
+            367,
+            935,
+            556
+          ],
+          "conf": 0.5716904997825623,
+          "center": [
+            856,
+            461
+          ],
+          "in_buslane": true
+        }
+      ],
+      "polygon": [
+        [
+          0,
+          0
+        ],
+        [
+          1089,
+          0
+        ],
+        [
+          1089,
+          726
+        ],
+        [
+          0,
+          726
+        ]
+      ],
+      "image_width": 1090,
+      "image_height": 727,
+      "image_name": "229A1005.jpg"
+    }
+  },
+  {
+    "timestamp": "2026-01-26T21:13:19.736776",
+    "image": "229A1005.jpg",
+    "stats": {
+      "total_motorcycles": 2,
+      "in_buslane": 2,
+      "violation": true,
+      "detections": [
+        {
+          "bbox": [
+            705,
+            276,
+            811,
+            428
+          ],
+          "conf": 0.7594192028045654,
+          "center": [
+            758,
+            352
+          ],
+          "in_buslane": true
+        },
+        {
+          "bbox": [
+            777,
+            367,
+            935,
+            556
+          ],
+          "conf": 0.5716904997825623,
+          "center": [
+            856,
+            461
+          ],
+          "in_buslane": true
+        }
+      ],
+      "polygon": [
+        [
+          32,
+          216
+        ],
+        [
+          478,
+          232
+        ],
+        [
+          1014,
+          358
+        ],
+        [
+          1071,
+          528
+        ],
+        [
+          837,
+          712
+        ],
+        [
+          41,
+          717
+        ],
+        [
+          577,
+          519
+        ],
+        [
+          705,
+          411
+        ],
+        [
+          532,
+          292
+        ]
+      ],
+      "image_width": 1090,
+      "image_height": 727,
+      "image_name": "229A1005.jpg"
+    }
+  },
+  {
+    "timestamp": "2026-01-26T21:14:27.272110",
+    "image": "0x0.jpg",
+    "stats": {
+      "total_motorcycles": 1,
+      "in_buslane": 1,
+      "violation": true,
+      "detections": [
+        {
+          "bbox": [
+            1313,
+            1298,
+            1625,
+            1767
+          ],
+          "conf": 0.5983802676200867,
+          "center": [
+            1469,
+            1532
+          ],
+          "in_buslane": true
+        }
+      ],
+      "polygon": [
+        [
+          0,
+          0
+        ],
+        [
+          2999,
+          0
+        ],
+        [
+          2999,
+          3033
+        ],
+        [
+          0,
+          3033
+        ]
+      ],
+      "image_width": 3000,
+      "image_height": 3034,
+      "image_name": "0x0.jpg"
+    }
+  },
+  {
+    "timestamp": "2026-01-26T21:18:19.013534",
+    "image": "435478.jpg",
+    "stats": {
+      "total_motorcycles": 4,
+      "in_buslane": 4,
+      "violation": true,
+      "detections": [
+        {
+          "bbox": [
+            894,
+            485,
+            1180,
+            908
+          ],
+          "conf": 0.8729612231254578,
+          "center": [
+            1037,
+            696
+          ],
+          "in_buslane": true
+        },
+        {
+          "bbox": [
+            491,
+            314,
+            747,
+            687
+          ],
+          "conf": 0.8218222856521606,
+          "center": [
+            619,
+            500
+          ],
+          "in_buslane": true
+        },
+        {
+          "bbox": [
+            1328,
+            345,
+            1604,
+            754
+          ],
+          "conf": 0.7850845456123352,
+          "center": [
+            1466,
+            549
+          ],
+          "in_buslane": true
+        },
+        {
+          "bbox": [
+            158,
+            292,
+            414,
+            655
+          ],
+          "conf": 0.7441023588180542,
+          "center": [
+            286,
+            473
+          ],
+          "in_buslane": true
+        }
+      ],
+      "polygon": [
+        [
+          0,
+          0
+        ],
+        [
+          1799,
+          0
+        ],
+        [
+          1799,
+          1199
+        ],
+        [
+          0,
+          1199
+        ]
+      ],
+      "image_width": 1800,
+      "image_height": 1200,
+      "image_name": "435478.jpg"
+    }
+  },
+  {
+    "timestamp": "2026-01-26T21:19:12.508320",
+    "image": "435478.jpg",
+    "stats": {
+      "total_motorcycles": 4,
+      "in_buslane": 2,
+      "violation": true,
+      "detections": [
+        {
+          "bbox": [
+            894,
+            485,
+            1180,
+            908
+          ],
+          "conf": 0.8729612231254578,
+          "center": [
+            1037,
+            696
+          ],
+          "in_buslane": true
+        },
+        {
+          "bbox": [
+            491,
+            314,
+            747,
+            687
+          ],
+          "conf": 0.8218222856521606,
+          "center": [
+            619,
+            500
+          ],
+          "in_buslane": false
+        },
+        {
+          "bbox": [
+            1328,
+            345,
+            1604,
+            754
+          ],
+          "conf": 0.7850845456123352,
+          "center": [
+            1466,
+            549
+          ],
+          "in_buslane": true
+        },
+        {
+          "bbox": [
+            158,
+            292,
+            414,
+            655
+          ],
+          "conf": 0.7441023588180542,
+          "center": [
+            286,
+            473
+          ],
+          "in_buslane": false
+        }
+      ],
+      "polygon": [
+        [
+          1512,
+          14
+        ],
+        [
+          1605,
+          158
+        ],
+        [
+          1783,
+          595
+        ],
+        [
+          1800,
+          1173
+        ],
+        [
+          972,
+          1158
+        ],
+        [
+          916,
+          202
+        ],
+        [
+          916,
+          17
+        ]
+      ],
+      "image_width": 1800,
+      "image_height": 1200,
+      "image_name": "435478.jpg"
+    }
+  },
+  {
+    "timestamp": "2026-01-26T21:20:01.312994",
+    "image": "435478.jpg",
+    "stats": {
+      "total_motorcycles": 4,
+      "in_buslane": 3,
+      "violation": true,
+      "detections": [
+        {
+          "bbox": [
+            894,
+            485,
+            1180,
+            908
+          ],
+          "conf": 0.8729612231254578,
+          "center": [
+            1037,
+            696
+          ],
+          "in_buslane": true
+        },
+        {
+          "bbox": [
+            491,
+            314,
+            747,
+            687
+          ],
+          "conf": 0.8218222856521606,
+          "center": [
+            619,
+            500
+          ],
+          "in_buslane": true
+        },
+        {
+          "bbox": [
+            1328,
+            345,
+            1604,
+            754
+          ],
+          "conf": 0.7850845456123352,
+          "center": [
+            1466,
+            549
+          ],
+          "in_buslane": true
+        },
+        {
+          "bbox": [
+            158,
+            292,
+            414,
+            655
+          ],
+          "conf": 0.7441023588180542,
+          "center": [
+            286,
+            473
+          ],
+          "in_buslane": false
+        }
+      ],
+      "polygon": [
+        [
+          1512,
+          14
+        ],
+        [
+          1605,
+          158
+        ],
+        [
+          1783,
+          595
+        ],
+        [
+          1800,
+          1173
+        ],
+        [
+          972,
+          1158
+        ],
+        [
+          390,
+          462
+        ],
+        [
+          916,
+          17
+        ],
+        [
+          1205,
+          62
+        ]
+      ],
+      "image_width": 1800,
+      "image_height": 1200,
+      "image_name": "435478.jpg"
+    }
+  },
+  {
+    "timestamp": "2026-01-26T21:20:34.232297",
+    "image": "435478.jpg",
+    "stats": {
+      "total_motorcycles": 4,
+      "in_buslane": 2,
+      "violation": true,
+      "detections": [
+        {
+          "bbox": [
+            894,
+            485,
+            1180,
+            908
+          ],
+          "conf": 0.8729612231254578,
+          "center": [
+            1037,
+            696
+          ],
+          "in_buslane": true
+        },
+        {
+          "bbox": [
+            491,
+            314,
+            747,
+            687
+          ],
+          "conf": 0.8218222856521606,
+          "center": [
+            619,
+            500
+          ],
+          "in_buslane": false
+        },
+        {
+          "bbox": [
+            1328,
+            345,
+            1604,
+            754
+          ],
+          "conf": 0.7850845456123352,
+          "center": [
+            1466,
+            549
+          ],
+          "in_buslane": true
+        },
+        {
+          "bbox": [
+            158,
+            292,
+            414,
+            655
+          ],
+          "conf": 0.7441023588180542,
+          "center": [
+            286,
+            473
+          ],
+          "in_buslane": false
+        }
+      ],
+      "polygon": [
+        [
+          1512,
+          14
+        ],
+        [
+          1605,
+          158
+        ],
+        [
+          1783,
+          595
+        ],
+        [
+          1800,
+          1173
+        ],
+        [
+          972,
+          1158
+        ],
+        [
+          920,
+          526
+        ],
+        [
+          916,
+          17
+        ],
+        [
+          1205,
+          62
+        ]
+      ],
+      "image_width": 1800,
+      "image_height": 1200,
+      "image_name": "435478.jpg"
+    }
+  },
+  {
+    "timestamp": "2026-01-26T21:28:35.218566",
+    "image": "загруженное.jpg",
+    "stats": {
+      "total_motorcycles": 13,
+      "in_buslane": 13,
+      "violation": true,
+      "detections": [
+        {
+          "bbox": [
+            833,
+            206,
+            939,
+            355
+          ],
+          "conf": 0.8406507968902588,
+          "center": [
+            886,
+            280
+          ],
+          "in_buslane": true
+        },
+        {
+          "bbox": [
+            457,
+            184,
+            552,
+            308
+          ],
+          "conf": 0.8384867310523987,
+          "center": [
+            504,
+            246
+          ],
+          "in_buslane": true
+        },
+        {
+          "bbox": [
+            332,
+            120,
+            414,
+            238
+          ],
+          "conf": 0.7681900858879089,
+          "center": [
+            373,
+            179
+          ],
+          "in_buslane": true
+        },
+        {
+          "bbox": [
+            36,
+            230,
+            149,
+            374
+          ],
+          "conf": 0.7630395293235779,
+          "center": [
+            92,
+            302
+          ],
+          "in_buslane": true
+        },
+        {
+          "bbox": [
+            434,
+            65,
+            493,
+            158
+          ],
+          "conf": 0.7465593814849854,
+          "center": [
+            463,
+            111
+          ],
+          "in_buslane": true
+        },
+        {
+          "bbox": [
+            926,
+            0,
+            999,
+            103
+          ],
+          "conf": 0.6925983428955078,
+          "center": [
+            962,
+            51
+          ],
+          "in_buslane": true
+        },
+        {
+          "bbox": [
+            830,
+            418,
+            951,
+            607
+          ],
+          "conf": 0.6526601314544678,
+          "center": [
+            890,
+            512
+          ],
+          "in_buslane": true
+        },
+        {
+          "bbox": [
+            607,
+            19,
+            676,
+            135
+          ],
+          "conf": 0.6307403445243835,
+          "center": [
+            641,
+            77
+          ],
+          "in_buslane": true
+        },
+        {
+          "bbox": [
+            290,
+            310,
+            384,
+            452
+          ],
+          "conf": 0.6244040727615356,
+          "center": [
+            337,
+            381
+          ],
+          "in_buslane": true
+        },
+        {
+          "bbox": [
+            783,
+            28,
+            851,
+            136
+          ],
+          "conf": 0.5807266235351562,
+          "center": [
+            817,
+            82
+          ],
+          "in_buslane": true
+        },
+        {
+          "bbox": [
+            374,
+            8,
+            437,
+            79
+          ],
+          "conf": 0.507400631904602,
+          "center": [
+            405,
+            43
+          ],
+          "in_buslane": true
+        },
+        {
+          "bbox": [
+            606,
+            340,
+            728,
+            493
+          ],
+          "conf": 0.4985777735710144,
+          "center": [
+            667,
+            416
+          ],
+          "in_buslane": true
+        },
+        {
+          "bbox": [
+            670,
+            207,
+            759,
+            333
+          ],
+          "conf": 0.4444882571697235,
+          "center": [
+            714,
+            270
+          ],
+          "in_buslane": true
+        }
+      ],
+      "polygon": [
+        [
+          0,
+          0
+        ],
+        [
+          999,
+          0
+        ],
+        [
+          999,
+          665
+        ],
+        [
+          0,
+          665
+        ]
+      ],
+      "image_width": 1000,
+      "image_height": 666,
+      "image_name": "загруженное.jpg"
+    }
+  },
+  {
+    "timestamp": "2026-01-26T21:29:55.313207",
+    "image": "загруженное.jpg",
+    "stats": {
+      "total_motorcycles": 13,
+      "in_buslane": 4,
+      "violation": true,
+      "detections": [
+        {
+          "bbox": [
+            833,
+            206,
+            939,
+            355
+          ],
+          "conf": 0.8406507968902588,
+          "center": [
+            886,
+            280
+          ],
+          "in_buslane": false
+        },
+        {
+          "bbox": [
+            457,
+            184,
+            552,
+            308
+          ],
+          "conf": 0.8384867310523987,
+          "center": [
+            504,
+            246
+          ],
+          "in_buslane": false
+        },
+        {
+          "bbox": [
+            332,
+            120,
+            414,
+            238
+          ],
+          "conf": 0.7681900858879089,
+          "center": [
+            373,
+            179
+          ],
+          "in_buslane": true
+        },
+        {
+          "bbox": [
+            36,
+            230,
+            149,
+            374
+          ],
+          "conf": 0.7630395293235779,
+          "center": [
+            92,
+            302
+          ],
+          "in_buslane": true
+        },
+        {
+          "bbox": [
+            434,
+            65,
+            493,
+            158
+          ],
+          "conf": 0.7465593814849854,
+          "center": [
+            463,
+            111
+          ],
+          "in_buslane": true
+        },
+        {
+          "bbox": [
+            926,
+            0,
+            999,
+            103
+          ],
+          "conf": 0.6925983428955078,
+          "center": [
+            962,
+            51
+          ],
+          "in_buslane": false
+        },
+        {
+          "bbox": [
+            830,
+            418,
+            951,
+            607
+          ],
+          "conf": 0.6526601314544678,
+          "center": [
+            890,
+            512
+          ],
+          "in_buslane": false
+        },
+        {
+          "bbox": [
+            607,
+            19,
+            676,
+            135
+          ],
+          "conf": 0.6307403445243835,
+          "center": [
+            641,
+            77
+          ],
+          "in_buslane": false
+        },
+        {
+          "bbox": [
+            290,
+            310,
+            384,
+            452
+          ],
+          "conf": 0.6244040727615356,
+          "center": [
+            337,
+            381
+          ],
+          "in_buslane": false
+        },
+        {
+          "bbox": [
+            783,
+            28,
+            851,
+            136
+          ],
+          "conf": 0.5807266235351562,
+          "center": [
+            817,
+            82
+          ],
+          "in_buslane": false
+        },
+        {
+          "bbox": [
+            374,
+            8,
+            437,
+            79
+          ],
+          "conf": 0.507400631904602,
+          "center": [
+            405,
+            43
+          ],
+          "in_buslane": true
+        },
+        {
+          "bbox": [
+            606,
+            340,
+            728,
+            493
+          ],
+          "conf": 0.4985777735710144,
+          "center": [
+            667,
+            416
+          ],
+          "in_buslane": false
+        },
+        {
+          "bbox": [
+            670,
+            207,
+            759,
+            333
+          ],
+          "conf": 0.4444882571697235,
+          "center": [
+            714,
+            270
+          ],
+          "in_buslane": false
+        }
+      ],
+      "polygon": [
+        [
+          385,
+          6
+        ],
+        [
+          669,
+          0
+        ],
+        [
+          511,
+          138
+        ],
+        [
+          363,
+          267
+        ],
+        [
+          97,
+          652
+        ],
+        [
+          0,
+          650
+        ],
+        [
+          5,
+          245
+        ],
+        [
+          246,
+          78
+        ]
+      ],
+      "image_width": 1000,
+      "image_height": 666,
+      "image_name": "загруженное.jpg"
+    }
+  },
+  {
+    "timestamp": "2026-01-26T21:32:11.105828",
+    "image": "30949-383991398_tiny.mp4",
+    "stats": {
+      "total_frames": 462,
+      "total_motorcycles": 2,
+      "in_buslane": 2,
+      "violation": true
+    }
+  },
+  {
+    "timestamp": "2026-01-26T21:32:21.627523",
+    "image": "30949-383991398_tiny.mp4",
+    "stats": {
+      "total_frames": 462,
+      "total_motorcycles": 2,
+      "in_buslane": 2,
+      "violation": true
+    }
+  },
+  {
+    "timestamp": "2026-01-26T21:32:25.303856",
+    "image": "30949-383991398_tiny.mp4",
+    "stats": {
+      "total_frames": 462,
+      "total_motorcycles": 2,
+      "in_buslane": 2,
+      "violation": true
+    }
+  },
+  {
+    "timestamp": "2026-01-26T21:32:32.762926",
+    "image": "30949-383991398_tiny.mp4",
+    "stats": {
+      "total_frames": 462,
+      "total_motorcycles": 2,
+      "in_buslane": 2,
+      "violation": true
+    }
+  },
+  {
+    "timestamp": "2026-01-29T00:44:39.173226",
+    "image": "загруженное.jpg",
+    "stats": {
+      "total_motorcycles": 13,
+      "in_buslane": 13,
+      "violation": true,
+      "detections": [
+        {
+          "bbox": [
+            833,
+            206,
+            939,
+            355
+          ],
+          "conf": 0.8406507968902588,
+          "center": [
+            886,
+            280
+          ],
+          "in_buslane": true
+        },
+        {
+          "bbox": [
+            457,
+            184,
+            552,
+            308
+          ],
+          "conf": 0.8384867310523987,
+          "center": [
+            504,
+            246
+          ],
+          "in_buslane": true
+        },
+        {
+          "bbox": [
+            332,
+            120,
+            414,
+            238
+          ],
+          "conf": 0.7681900858879089,
+          "center": [
+            373,
+            179
+          ],
+          "in_buslane": true
+        },
+        {
+          "bbox": [
+            36,
+            230,
+            149,
+            374
+          ],
+          "conf": 0.7630395293235779,
+          "center": [
+            92,
+            302
+          ],
+          "in_buslane": true
+        },
+        {
+          "bbox": [
+            434,
+            65,
+            493,
+            158
+          ],
+          "conf": 0.7465593814849854,
+          "center": [
+            463,
+            111
+          ],
+          "in_buslane": true
+        },
+        {
+          "bbox": [
+            926,
+            0,
+            999,
+            103
+          ],
+          "conf": 0.6925983428955078,
+          "center": [
+            962,
+            51
+          ],
+          "in_buslane": true
+        },
+        {
+          "bbox": [
+            830,
+            418,
+            951,
+            607
+          ],
+          "conf": 0.6526601314544678,
+          "center": [
+            890,
+            512
+          ],
+          "in_buslane": true
+        },
+        {
+          "bbox": [
+            607,
+            19,
+            676,
+            135
+          ],
+          "conf": 0.6307403445243835,
+          "center": [
+            641,
+            77
+          ],
+          "in_buslane": true
+        },
+        {
+          "bbox": [
+            290,
+            310,
+            384,
+            452
+          ],
+          "conf": 0.6244040727615356,
+          "center": [
+            337,
+            381
+          ],
+          "in_buslane": true
+        },
+        {
+          "bbox": [
+            783,
+            28,
+            851,
+            136
+          ],
+          "conf": 0.5807266235351562,
+          "center": [
+            817,
+            82
+          ],
+          "in_buslane": true
+        },
+        {
+          "bbox": [
+            374,
+            8,
+            437,
+            79
+          ],
+          "conf": 0.507400631904602,
+          "center": [
+            405,
+            43
+          ],
+          "in_buslane": true
+        },
+        {
+          "bbox": [
+            606,
+            340,
+            728,
+            493
+          ],
+          "conf": 0.4985777735710144,
+          "center": [
+            667,
+            416
+          ],
+          "in_buslane": true
+        },
+        {
+          "bbox": [
+            670,
+            207,
+            759,
+            333
+          ],
+          "conf": 0.4444882571697235,
+          "center": [
+            714,
+            270
+          ],
+          "in_buslane": true
+        }
+      ],
+      "polygon": [
+        [
+          0,
+          0
+        ],
+        [
+          999,
+          0
+        ],
+        [
+          999,
+          665
+        ],
+        [
+          0,
+          665
+        ]
+      ],
+      "image_width": 1000,
+      "image_height": 666,
+      "image_name": "загруженное.jpg"
+    }
+  },
+  {
+    "timestamp": "2026-01-29T00:45:06.994262",
+    "image": "загруженное.jpg",
+    "stats": {
+      "total_motorcycles": 13,
+      "in_buslane": 4,
+      "violation": true,
+      "detections": [
+        {
+          "bbox": [
+            833,
+            206,
+            939,
+            355
+          ],
+          "conf": 0.8406507968902588,
+          "center": [
+            886,
+            280
+          ],
+          "in_buslane": false
+        },
+        {
+          "bbox": [
+            457,
+            184,
+            552,
+            308
+          ],
+          "conf": 0.8384867310523987,
+          "center": [
+            504,
+            246
+          ],
+          "in_buslane": false
+        },
+        {
+          "bbox": [
+            332,
+            120,
+            414,
+            238
+          ],
+          "conf": 0.7681900858879089,
+          "center": [
+            373,
+            179
+          ],
+          "in_buslane": true
+        },
+        {
+          "bbox": [
+            36,
+            230,
+            149,
+            374
+          ],
+          "conf": 0.7630395293235779,
+          "center": [
+            92,
+            302
+          ],
+          "in_buslane": true
+        },
+        {
+          "bbox": [
+            434,
+            65,
+            493,
+            158
+          ],
+          "conf": 0.7465593814849854,
+          "center": [
+            463,
+            111
+          ],
+          "in_buslane": true
+        },
+        {
+          "bbox": [
+            926,
+            0,
+            999,
+            103
+          ],
+          "conf": 0.6925983428955078,
+          "center": [
+            962,
+            51
+          ],
+          "in_buslane": false
+        },
+        {
+          "bbox": [
+            830,
+            418,
+            951,
+            607
+          ],
+          "conf": 0.6526601314544678,
+          "center": [
+            890,
+            512
+          ],
+          "in_buslane": false
+        },
+        {
+          "bbox": [
+            607,
+            19,
+            676,
+            135
+          ],
+          "conf": 0.6307403445243835,
+          "center": [
+            641,
+            77
+          ],
+          "in_buslane": false
+        },
+        {
+          "bbox": [
+            290,
+            310,
+            384,
+            452
+          ],
+          "conf": 0.6244040727615356,
+          "center": [
+            337,
+            381
+          ],
+          "in_buslane": false
+        },
+        {
+          "bbox": [
+            783,
+            28,
+            851,
+            136
+          ],
+          "conf": 0.5807266235351562,
+          "center": [
+            817,
+            82
+          ],
+          "in_buslane": false
+        },
+        {
+          "bbox": [
+            374,
+            8,
+            437,
+            79
+          ],
+          "conf": 0.507400631904602,
+          "center": [
+            405,
+            43
+          ],
+          "in_buslane": true
+        },
+        {
+          "bbox": [
+            606,
+            340,
+            728,
+            493
+          ],
+          "conf": 0.4985777735710144,
+          "center": [
+            667,
+            416
+          ],
+          "in_buslane": false
+        },
+        {
+          "bbox": [
+            670,
+            207,
+            759,
+            333
+          ],
+          "conf": 0.4444882571697235,
+          "center": [
+            714,
+            270
+          ],
+          "in_buslane": false
+        }
+      ],
+      "polygon": [
+        [
+          342,
+          1
+        ],
+        [
+          657,
+          1
+        ],
+        [
+          443,
+          184
+        ],
+        [
+          56,
+          666
+        ],
+        [
+          7,
+          230
+        ],
+        [
+          233,
+          59
+        ]
+      ],
+      "image_width": 1000,
+      "image_height": 666,
+      "image_name": "загруженное.jpg"
+    }
+  },
+  {
+    "timestamp": "2026-01-29T00:52:19.610702",
+    "image": "загруженное.jpg",
+    "stats": {
+      "total_motorcycles": 13,
+      "in_buslane": 13,
+      "violation": true,
+      "detections": [
+        {
+          "bbox": [
+            833,
+            206,
+            939,
+            355
+          ],
+          "conf": 0.8406507968902588,
+          "center": [
+            886,
+            280
+          ],
+          "in_buslane": true
+        },
+        {
+          "bbox": [
+            457,
+            184,
+            552,
+            308
+          ],
+          "conf": 0.8384867310523987,
+          "center": [
+            504,
+            246
+          ],
+          "in_buslane": true
+        },
+        {
+          "bbox": [
+            332,
+            120,
+            414,
+            238
+          ],
+          "conf": 0.7681900858879089,
+          "center": [
+            373,
+            179
+          ],
+          "in_buslane": true
+        },
+        {
+          "bbox": [
+            36,
+            230,
+            149,
+            374
+          ],
+          "conf": 0.7630395293235779,
+          "center": [
+            92,
+            302
+          ],
+          "in_buslane": true
+        },
+        {
+          "bbox": [
+            434,
+            65,
+            493,
+            158
+          ],
+          "conf": 0.7465593814849854,
+          "center": [
+            463,
+            111
+          ],
+          "in_buslane": true
+        },
+        {
+          "bbox": [
+            926,
+            0,
+            999,
+            103
+          ],
+          "conf": 0.6925983428955078,
+          "center": [
+            962,
+            51
+          ],
+          "in_buslane": true
+        },
+        {
+          "bbox": [
+            830,
+            418,
+            951,
+            607
+          ],
+          "conf": 0.6526601314544678,
+          "center": [
+            890,
+            512
+          ],
+          "in_buslane": true
+        },
+        {
+          "bbox": [
+            607,
+            19,
+            676,
+            135
+          ],
+          "conf": 0.6307403445243835,
+          "center": [
+            641,
+            77
+          ],
+          "in_buslane": true
+        },
+        {
+          "bbox": [
+            290,
+            310,
+            384,
+            452
+          ],
+          "conf": 0.6244040727615356,
+          "center": [
+            337,
+            381
+          ],
+          "in_buslane": true
+        },
+        {
+          "bbox": [
+            783,
+            28,
+            851,
+            136
+          ],
+          "conf": 0.5807266235351562,
+          "center": [
+            817,
+            82
+          ],
+          "in_buslane": true
+        },
+        {
+          "bbox": [
+            374,
+            8,
+            437,
+            79
+          ],
+          "conf": 0.507400631904602,
+          "center": [
+            405,
+            43
+          ],
+          "in_buslane": true
+        },
+        {
+          "bbox": [
+            606,
+            340,
+            728,
+            493
+          ],
+          "conf": 0.4985777735710144,
+          "center": [
+            667,
+            416
+          ],
+          "in_buslane": true
+        },
+        {
+          "bbox": [
+            670,
+            207,
+            759,
+            333
+          ],
+          "conf": 0.4444882571697235,
+          "center": [
+            714,
+            270
+          ],
+          "in_buslane": true
+        }
+      ],
+      "polygon": [
+        [
+          0,
+          0
+        ],
+        [
+          999,
+          0
+        ],
+        [
+          999,
+          665
+        ],
+        [
+          0,
+          665
+        ]
+      ],
+      "image_width": 1000,
+      "image_height": 666,
+      "image_name": "загруженное.jpg"
+    }
+  },
+  {
+    "timestamp": "2026-01-29T00:54:37.145373",
+    "image": "загруженное.jpg",
+    "stats": {
+      "total_motorcycles": 13,
+      "in_buslane": 4,
+      "violation": true,
+      "detections": [
+        {
+          "bbox": [
+            833,
+            206,
+            939,
+            355
+          ],
+          "conf": 0.8406507968902588,
+          "center": [
+            886,
+            280
+          ],
+          "in_buslane": false
+        },
+        {
+          "bbox": [
+            457,
+            184,
+            552,
+            308
+          ],
+          "conf": 0.8384867310523987,
+          "center": [
+            504,
+            246
+          ],
+          "in_buslane": false
+        },
+        {
+          "bbox": [
+            332,
+            120,
+            414,
+            238
+          ],
+          "conf": 0.7681900858879089,
+          "center": [
+            373,
+            179
+          ],
+          "in_buslane": true
+        },
+        {
+          "bbox": [
+            36,
+            230,
+            149,
+            374
+          ],
+          "conf": 0.7630395293235779,
+          "center": [
+            92,
+            302
+          ],
+          "in_buslane": true
+        },
+        {
+          "bbox": [
+            434,
+            65,
+            493,
+            158
+          ],
+          "conf": 0.7465593814849854,
+          "center": [
+            463,
+            111
+          ],
+          "in_buslane": true
+        },
+        {
+          "bbox": [
+            926,
+            0,
+            999,
+            103
+          ],
+          "conf": 0.6925983428955078,
+          "center": [
+            962,
+            51
+          ],
+          "in_buslane": false
+        },
+        {
+          "bbox": [
+            830,
+            418,
+            951,
+            607
+          ],
+          "conf": 0.6526601314544678,
+          "center": [
+            890,
+            512
+          ],
+          "in_buslane": false
+        },
+        {
+          "bbox": [
+            607,
+            19,
+            676,
+            135
+          ],
+          "conf": 0.6307403445243835,
+          "center": [
+            641,
+            77
+          ],
+          "in_buslane": false
+        },
+        {
+          "bbox": [
+            290,
+            310,
+            384,
+            452
+          ],
+          "conf": 0.6244040727615356,
+          "center": [
+            337,
+            381
+          ],
+          "in_buslane": false
+        },
+        {
+          "bbox": [
+            783,
+            28,
+            851,
+            136
+          ],
+          "conf": 0.5807266235351562,
+          "center": [
+            817,
+            82
+          ],
+          "in_buslane": false
+        },
+        {
+          "bbox": [
+            374,
+            8,
+            437,
+            79
+          ],
+          "conf": 0.507400631904602,
+          "center": [
+            405,
+            43
+          ],
+          "in_buslane": true
+        },
+        {
+          "bbox": [
+            606,
+            340,
+            728,
+            493
+          ],
+          "conf": 0.4985777735710144,
+          "center": [
+            667,
+            416
+          ],
+          "in_buslane": false
+        },
+        {
+          "bbox": [
+            670,
+            207,
+            759,
+            333
+          ],
+          "conf": 0.4444882571697235,
+          "center": [
+            714,
+            270
+          ],
+          "in_buslane": false
+        }
+      ],
+      "polygon": [
+        [
+          340,
+          0
+        ],
+        [
+          684,
+          0
+        ],
+        [
+          447,
+          187
+        ],
+        [
+          79,
+          657
+        ],
+        [
+          5,
+          655
+        ],
+        [
+          0,
+          193
+        ],
+        [
+          134,
+          102
+        ]
+      ],
+      "image_width": 1000,
+      "image_height": 666,
+      "image_name": "загруженное.jpg"
+    }
+  },
+  {
+    "timestamp": "2026-01-29T00:54:40.280950",
+    "image": "30949-383991398_tiny.mp4",
+    "stats": {
+      "total_frames": 462,
+      "total_motorcycles": 47,
+      "in_buslane": 47,
+      "violation": true
+    }
+  },
+  {
+    "timestamp": "2026-01-29T00:54:44.626078",
+    "image": "30949-383991398_tiny.mp4",
+    "stats": {
+      "total_frames": 462,
+      "total_motorcycles": 47,
+      "in_buslane": 47,
+      "violation": true
+    }
+  },
+  {
+    "timestamp": "2026-01-29T00:54:48.648989",
+    "image": "30949-383991398_tiny.mp4",
+    "stats": {
+      "total_frames": 462,
+      "total_motorcycles": 47,
+      "in_buslane": 47,
+      "violation": true
+    }
+  },
+  {
+    "timestamp": "2026-01-29T00:55:02.219472",
+    "image": "30949-383991398_tiny.mp4",
+    "stats": {
+      "total_frames": 462,
+      "total_motorcycles": 47,
+      "in_buslane": 47,
+      "violation": true
+    }
+  },
+  {
+    "timestamp": "2026-01-29T00:55:02.762308",
+    "image": "30949-383991398_tiny.mp4",
+    "stats": {
+      "total_frames": 462,
+      "total_motorcycles": 47,
+      "in_buslane": 47,
+      "violation": true
+    }
+  },
+  {
+    "timestamp": "2026-01-29T00:55:03.628944",
+    "image": "30949-383991398_tiny.mp4",
+    "stats": {
+      "total_frames": 462,
+      "total_motorcycles": 47,
+      "in_buslane": 47,
+      "violation": true
+    }
+  },
+  {
+    "timestamp": "2026-01-29T01:01:50.871277",
+    "image": "Video Project.mp4",
+    "stats": {
+      "total_frames": 229,
+      "total_motorcycles": 18,
+      "in_buslane": 18,
+      "violation": true
+    }
+  },
+  {
+    "timestamp": "2026-01-29T01:01:52.867770",
+    "image": "Video Project.mp4",
+    "stats": {
+      "total_frames": 229,
+      "total_motorcycles": 18,
+      "in_buslane": 18,
+      "violation": true
+    }
+  },
+  {
+    "timestamp": "2026-01-29T01:05:07.582335",
+    "image": "Video Project.mp4",
+    "stats": {
+      "total_frames": 229,
+      "total_motorcycles": 18,
+      "in_buslane": 18,
+      "violation": true
+    }
+  },
+  {
+    "timestamp": "2026-01-29T01:06:08.888524",
+    "image": "Video Project.mp4",
+    "stats": {
+      "total_frames": 229,
+      "total_motorcycles": 18,
+      "in_buslane": 18,
+      "violation": true
+    }
+  },
+  {
+    "timestamp": "2026-01-29T01:06:19.914540",
+    "image": "Video Project.mp4",
+    "stats": {
+      "total_frames": 229,
+      "total_motorcycles": 18,
+      "in_buslane": 18,
+      "violation": true
+    }
+  },
+  {
+    "timestamp": "2026-01-29T01:06:21.003860",
+    "image": "Video Project.mp4",
+    "stats": {
+      "total_frames": 229,
+      "total_motorcycles": 18,
+      "in_buslane": 18,
+      "violation": true
+    }
+  },
+  {
+    "timestamp": "2026-01-29T01:21:28.475161",
+    "image": "video_2026-01-29_01-20-24.mp4",
+    "stats": {
+      "total_frames": 701,
+      "total_motorcycles": 5,
+      "in_buslane": 5,
+      "violation": true
+    }
+  },
+  {
+    "timestamp": "2026-01-29T01:23:57.907029",
+    "image": "video_2026-01-29_01-20-24.mp4",
+    "stats": {
+      "total_frames": 701,
+      "total_motorcycles": 5,
+      "in_buslane": 5,
+      "violation": true
+    }
+  },
+  {
+    "timestamp": "2026-01-29T01:24:47.005845",
+    "image": "video_2026-01-29_01-20-24.mp4",
+    "stats": {
+      "total_frames": 701,
+      "total_motorcycles": 5,
+      "in_buslane": 5,
+      "violation": true
+    }
+  },
+  {
+    "timestamp": "2026-01-29T01:24:50.065869",
+    "image": "video_2026-01-29_01-20-24.mp4",
+    "stats": {
+      "total_frames": 701,
+      "total_motorcycles": 5,
+      "in_buslane": 5,
+      "violation": true
+    }
+  },
+  {
+    "timestamp": "2026-01-29T01:24:52.406103",
+    "image": "video_2026-01-29_01-20-24.mp4",
+    "stats": {
+      "total_frames": 701,
+      "total_motorcycles": 5,
+      "in_buslane": 5,
+      "violation": true
+    }
+  },
+  {
+    "timestamp": "2026-01-29T01:31:47.176278",
+    "image": "video_2026-01-29_01-20-24.mp4",
+    "stats": {
+      "total_frames": 701,
+      "total_motorcycles": 5,
+      "in_buslane": 5,
+      "violation": true
+    }
+  },
+  {
+    "timestamp": "2026-01-29T01:31:51.260728",
+    "image": "video_2026-01-29_01-20-24.mp4",
+    "stats": {
+      "total_frames": 701,
+      "total_motorcycles": 5,
+      "in_buslane": 5,
+      "violation": true
+    }
+  },
+  {
+    "timestamp": "2026-01-29T01:31:52.064053",
+    "image": "video_2026-01-29_01-20-24.mp4",
+    "stats": {
+      "total_frames": 701,
+      "total_motorcycles": 5,
+      "in_buslane": 5,
+      "violation": true
+    }
+  },
+  {
+    "timestamp": "2026-01-29T01:32:30.522844",
+    "image": "Video Project.mp4",
+    "stats": {
+      "total_frames": 229,
+      "total_motorcycles": 18,
+      "in_buslane": 18,
+      "violation": true
+    }
+  },
+  {
+    "timestamp": "2026-01-29T01:32:38.140771",
+    "image": "Video Project.mp4",
+    "stats": {
+      "total_frames": 229,
+      "total_motorcycles": 18,
+      "in_buslane": 18,
+      "violation": true
+    }
+  },
+  {
+    "timestamp": "2026-01-29T01:34:51.335229",
+    "image": "video_2026-01-29_01-20-24.mp4",
+    "stats": {
+      "total_frames": 701,
+      "total_motorcycles": 5,
+      "in_buslane": 5,
+      "violation": true
+    }
+  },
+  {
+    "timestamp": "2026-01-29T01:38:17.277329",
+    "image": "video_2026-01-29_01-20-24.mp4",
+    "stats": {
+      "total_frames": 701,
+      "total_motorcycles": 3,
+      "in_buslane": 3,
+      "violation": true
+    }
+  },
+  {
+    "timestamp": "2026-01-29T01:38:36.398591",
+    "image": "video_2026-01-29_01-20-24.mp4",
+    "stats": {
+      "total_frames": 701,
+      "total_motorcycles": 3,
+      "in_buslane": 3,
+      "violation": true
+    }
+  },
+  {
+    "timestamp": "2026-01-29T01:43:37.727529",
+    "image": "video_2026-01-29_01-20-24.mp4",
+    "stats": {
+      "total_frames": 701,
+      "total_motorcycles": 3,
+      "in_buslane": 3,
+      "violation": true
+    }
+  },
+  {
+    "timestamp": "2026-01-29T01:48:07.668447",
+    "image": "загруженное.jpg",
+    "stats": {
+      "total_motorcycles": 13,
+      "in_buslane": 13,
+      "violation": true,
+      "detections": [
+        {
+          "bbox": [
+            833,
+            206,
+            939,
+            355
+          ],
+          "conf": 0.8406507968902588,
+          "center": [
+            886,
+            280
+          ],
+          "in_buslane": true
+        },
+        {
+          "bbox": [
+            457,
+            184,
+            552,
+            308
+          ],
+          "conf": 0.8384867310523987,
+          "center": [
+            504,
+            246
+          ],
+          "in_buslane": true
+        },
+        {
+          "bbox": [
+            332,
+            120,
+            414,
+            238
+          ],
+          "conf": 0.7681900858879089,
+          "center": [
+            373,
+            179
+          ],
+          "in_buslane": true
+        },
+        {
+          "bbox": [
+            36,
+            230,
+            149,
+            374
+          ],
+          "conf": 0.7630395293235779,
+          "center": [
+            92,
+            302
+          ],
+          "in_buslane": true
+        },
+        {
+          "bbox": [
+            434,
+            65,
+            493,
+            158
+          ],
+          "conf": 0.7465593814849854,
+          "center": [
+            463,
+            111
+          ],
+          "in_buslane": true
+        },
+        {
+          "bbox": [
+            926,
+            0,
+            999,
+            103
+          ],
+          "conf": 0.6925983428955078,
+          "center": [
+            962,
+            51
+          ],
+          "in_buslane": true
+        },
+        {
+          "bbox": [
+            830,
+            418,
+            951,
+            607
+          ],
+          "conf": 0.6526601314544678,
+          "center": [
+            890,
+            512
+          ],
+          "in_buslane": true
+        },
+        {
+          "bbox": [
+            607,
+            19,
+            676,
+            135
+          ],
+          "conf": 0.6307403445243835,
+          "center": [
+            641,
+            77
+          ],
+          "in_buslane": true
+        },
+        {
+          "bbox": [
+            290,
+            310,
+            384,
+            452
+          ],
+          "conf": 0.6244040727615356,
+          "center": [
+            337,
+            381
+          ],
+          "in_buslane": true
+        },
+        {
+          "bbox": [
+            783,
+            28,
+            851,
+            136
+          ],
+          "conf": 0.5807266235351562,
+          "center": [
+            817,
+            82
+          ],
+          "in_buslane": true
+        },
+        {
+          "bbox": [
+            374,
+            8,
+            437,
+            79
+          ],
+          "conf": 0.507400631904602,
+          "center": [
+            405,
+            43
+          ],
+          "in_buslane": true
+        },
+        {
+          "bbox": [
+            606,
+            340,
+            728,
+            493
+          ],
+          "conf": 0.4985777735710144,
+          "center": [
+            667,
+            416
+          ],
+          "in_buslane": true
+        },
+        {
+          "bbox": [
+            670,
+            207,
+            759,
+            333
+          ],
+          "conf": 0.4444882571697235,
+          "center": [
+            714,
+            270
+          ],
+          "in_buslane": true
+        }
+      ],
+      "polygon": [
+        [
+          0,
+          0
+        ],
+        [
+          999,
+          0
+        ],
+        [
+          999,
+          665
+        ],
+        [
+          0,
+          665
+        ]
+      ],
+      "image_width": 1000,
+      "image_height": 666,
+      "image_name": "загруженное.jpg"
+    }
+  },
+  {
+    "timestamp": "2026-01-29T01:49:31.204327",
+    "image": "загруженное.jpg",
+    "stats": {
+      "total_motorcycles": 13,
+      "in_buslane": 4,
+      "violation": true,
+      "detections": [
+        {
+          "bbox": [
+            833,
+            206,
+            939,
+            355
+          ],
+          "conf": 0.8406507968902588,
+          "center": [
+            886,
+            280
+          ],
+          "in_buslane": false
+        },
+        {
+          "bbox": [
+            457,
+            184,
+            552,
+            308
+          ],
+          "conf": 0.8384867310523987,
+          "center": [
+            504,
+            246
+          ],
+          "in_buslane": false
+        },
+        {
+          "bbox": [
+            332,
+            120,
+            414,
+            238
+          ],
+          "conf": 0.7681900858879089,
+          "center": [
+            373,
+            179
+          ],
+          "in_buslane": true
+        },
+        {
+          "bbox": [
+            36,
+            230,
+            149,
+            374
+          ],
+          "conf": 0.7630395293235779,
+          "center": [
+            92,
+            302
+          ],
+          "in_buslane": true
+        },
+        {
+          "bbox": [
+            434,
+            65,
+            493,
+            158
+          ],
+          "conf": 0.7465593814849854,
+          "center": [
+            463,
+            111
+          ],
+          "in_buslane": true
+        },
+        {
+          "bbox": [
+            926,
+            0,
+            999,
+            103
+          ],
+          "conf": 0.6925983428955078,
+          "center": [
+            962,
+            51
+          ],
+          "in_buslane": false
+        },
+        {
+          "bbox": [
+            830,
+            418,
+            951,
+            607
+          ],
+          "conf": 0.6526601314544678,
+          "center": [
+            890,
+            512
+          ],
+          "in_buslane": false
+        },
+        {
+          "bbox": [
+            607,
+            19,
+            676,
+            135
+          ],
+          "conf": 0.6307403445243835,
+          "center": [
+            641,
+            77
+          ],
+          "in_buslane": false
+        },
+        {
+          "bbox": [
+            290,
+            310,
+            384,
+            452
+          ],
+          "conf": 0.6244040727615356,
+          "center": [
+            337,
+            381
+          ],
+          "in_buslane": false
+        },
+        {
+          "bbox": [
+            783,
+            28,
+            851,
+            136
+          ],
+          "conf": 0.5807266235351562,
+          "center": [
+            817,
+            82
+          ],
+          "in_buslane": false
+        },
+        {
+          "bbox": [
+            374,
+            8,
+            437,
+            79
+          ],
+          "conf": 0.507400631904602,
+          "center": [
+            405,
+            43
+          ],
+          "in_buslane": true
+        },
+        {
+          "bbox": [
+            606,
+            340,
+            728,
+            493
+          ],
+          "conf": 0.4985777735710144,
+          "center": [
+            667,
+            416
+          ],
+          "in_buslane": false
+        },
+        {
+          "bbox": [
+            670,
+            207,
+            759,
+            333
+          ],
+          "conf": 0.4444882571697235,
+          "center": [
+            714,
+            270
+          ],
+          "in_buslane": false
+        }
+      ],
+      "polygon": [
+        [
+          361,
+          0
+        ],
+        [
+          669,
+          0
+        ],
+        [
+          449,
+          175
+        ],
+        [
+          287,
+          360
+        ],
+        [
+          99,
+          650
+        ],
+        [
+          0,
+          658
+        ],
+        [
+          0,
+          226
+        ],
+        [
+          116,
+          136
+        ],
+        [
+          276,
+          49
+        ]
+      ],
+      "image_width": 1000,
+      "image_height": 666,
+      "image_name": "загруженное.jpg"
+    }
+  },
+  {
+    "timestamp": "2026-01-29T03:11:56.640715",
+    "image": "435478.jpg",
+    "stats": {
+      "total_motorcycles": 4,
+      "in_buslane": 4,
+      "violation": true,
+      "detections": [
+        {
+          "bbox": [
+            894,
+            485,
+            1180,
+            908
+          ],
+          "conf": 0.8729612231254578,
+          "center": [
+            1037,
+            696
+          ],
+          "in_buslane": true
+        },
+        {
+          "bbox": [
+            491,
+            314,
+            747,
+            687
+          ],
+          "conf": 0.8218222856521606,
+          "center": [
+            619,
+            500
+          ],
+          "in_buslane": true
+        },
+        {
+          "bbox": [
+            1328,
+            345,
+            1604,
+            754
+          ],
+          "conf": 0.7850845456123352,
+          "center": [
+            1466,
+            549
+          ],
+          "in_buslane": true
+        },
+        {
+          "bbox": [
+            158,
+            292,
+            414,
+            655
+          ],
+          "conf": 0.7441023588180542,
+          "center": [
+            286,
+            473
+          ],
+          "in_buslane": true
+        }
+      ],
+      "polygon": [
+        [
+          0,
+          0
+        ],
+        [
+          1799,
+          0
+        ],
+        [
+          1799,
+          1199
+        ],
+        [
+          0,
+          1199
+        ]
+      ],
+      "image_width": 1800,
+      "image_height": 1200,
+      "image_name": "435478.jpg"
+    }
+  },
+  {
+    "timestamp": "2026-01-29T03:26:35.324250",
+    "image": "0x0.jpg",
+    "stats": {
+      "total_motorcycles": 1,
+      "in_buslane": 1,
+      "violation": true,
+      "detections": [
+        {
+          "bbox": [
+            1313,
+            1298,
+            1625,
+            1767
+          ],
+          "conf": 0.5983802676200867,
+          "center": [
+            1469,
+            1532
+          ],
+          "in_buslane": true
+        }
+      ],
+      "polygon": [
+        [
+          0,
+          0
+        ],
+        [
+          2999,
+          0
+        ],
+        [
+          2999,
+          3033
+        ],
+        [
+          0,
+          3033
+        ]
+      ],
+      "image_width": 3000,
+      "image_height": 3034,
+      "image_name": "0x0.jpg"
+    }
+  },
+  {
+    "timestamp": "2026-01-29T03:26:54.684154",
+    "image": "0x0.jpg",
+    "stats": {
+      "total_motorcycles": 1,
+      "in_buslane": 1,
+      "violation": true,
+      "detections": [
+        {
+          "bbox": [
+            1313,
+            1298,
+            1625,
+            1767
+          ],
+          "conf": 0.5983802676200867,
+          "center": [
+            1469,
+            1532
+          ],
+          "in_buslane": true
+        }
+      ],
+      "polygon": [
+        [
+          823,
+          29
+        ],
+        [
+          1521,
+          10
+        ],
+        [
+          1829,
+          3034
+        ],
+        [
+          0,
+          3033
+        ]
+      ],
+      "image_width": 3000,
+      "image_height": 3034,
+      "image_name": "0x0.jpg"
+    }
+  },
+  {
+    "timestamp": "2026-01-29T03:47:45.288517",
+    "image": "0x0.jpg",
+    "stats": {
+      "total_motorcycles": 1,
+      "in_buslane": 1,
+      "violation": true,
+      "detections": [
+        {
+          "bbox": [
+            1313,
+            1298,
+            1625,
+            1767
+          ],
+          "conf": 0.5983802676200867,
+          "center": [
+            1469,
+            1532
+          ],
+          "in_buslane": true
+        }
+      ],
+      "polygon": [
+        [
+          823,
+          29
+        ],
+        [
+          1521,
+          10
+        ],
+        [
+          1829,
+          3034
+        ],
+        [
+          0,
+          3033
+        ]
+      ],
+      "image_width": 3000,
+      "image_height": 3034,
+      "image_name": "0x0.jpg"
+    }
+  },
+  {
+    "timestamp": "2026-01-29T03:48:00.404125",
+    "image": "загруженное.jpg",
+    "stats": {
+      "total_motorcycles": 13,
+      "in_buslane": 13,
+      "violation": true,
+      "detections": [
+        {
+          "bbox": [
+            833,
+            206,
+            939,
+            355
+          ],
+          "conf": 0.8406507968902588,
+          "center": [
+            886,
+            280
+          ],
+          "in_buslane": true
+        },
+        {
+          "bbox": [
+            457,
+            184,
+            552,
+            308
+          ],
+          "conf": 0.8384867310523987,
+          "center": [
+            504,
+            246
+          ],
+          "in_buslane": true
+        },
+        {
+          "bbox": [
+            332,
+            120,
+            414,
+            238
+          ],
+          "conf": 0.7681900858879089,
+          "center": [
+            373,
+            179
+          ],
+          "in_buslane": true
+        },
+        {
+          "bbox": [
+            36,
+            230,
+            149,
+            374
+          ],
+          "conf": 0.7630395293235779,
+          "center": [
+            92,
+            302
+          ],
+          "in_buslane": true
+        },
+        {
+          "bbox": [
+            434,
+            65,
+            493,
+            158
+          ],
+          "conf": 0.7465593814849854,
+          "center": [
+            463,
+            111
+          ],
+          "in_buslane": true
+        },
+        {
+          "bbox": [
+            926,
+            0,
+            999,
+            103
+          ],
+          "conf": 0.6925983428955078,
+          "center": [
+            962,
+            51
+          ],
+          "in_buslane": true
+        },
+        {
+          "bbox": [
+            830,
+            418,
+            951,
+            607
+          ],
+          "conf": 0.6526601314544678,
+          "center": [
+            890,
+            512
+          ],
+          "in_buslane": true
+        },
+        {
+          "bbox": [
+            607,
+            19,
+            676,
+            135
+          ],
+          "conf": 0.6307403445243835,
+          "center": [
+            641,
+            77
+          ],
+          "in_buslane": true
+        },
+        {
+          "bbox": [
+            290,
+            310,
+            384,
+            452
+          ],
+          "conf": 0.6244040727615356,
+          "center": [
+            337,
+            381
+          ],
+          "in_buslane": true
+        },
+        {
+          "bbox": [
+            783,
+            28,
+            851,
+            136
+          ],
+          "conf": 0.5807266235351562,
+          "center": [
+            817,
+            82
+          ],
+          "in_buslane": true
+        },
+        {
+          "bbox": [
+            374,
+            8,
+            437,
+            79
+          ],
+          "conf": 0.507400631904602,
+          "center": [
+            405,
+            43
+          ],
+          "in_buslane": true
+        },
+        {
+          "bbox": [
+            606,
+            340,
+            728,
+            493
+          ],
+          "conf": 0.4985777735710144,
+          "center": [
+            667,
+            416
+          ],
+          "in_buslane": true
+        },
+        {
+          "bbox": [
+            670,
+            207,
+            759,
+            333
+          ],
+          "conf": 0.4444882571697235,
+          "center": [
+            714,
+            270
+          ],
+          "in_buslane": true
+        }
+      ],
+      "polygon": [
+        [
+          0,
+          0
+        ],
+        [
+          999,
+          0
+        ],
+        [
+          999,
+          665
+        ],
+        [
+          0,
+          665
+        ]
+      ],
+      "image_width": 1000,
+      "image_height": 666,
+      "image_name": "загруженное.jpg"
+    }
+  },
+  {
+    "timestamp": "2026-01-29T03:50:24.747591",
+    "image": "60fcf2bc232dde773e31b132c805a22d.jpg",
+    "stats": {
+      "total_motorcycles": 7,
+      "in_buslane": 7,
+      "violation": true,
+      "detections": [
+        {
+          "bbox": [
+            992,
+            798,
+            1169,
+            1058
+          ],
+          "conf": 0.6524456739425659,
+          "center": [
+            1080,
+            928
+          ],
+          "in_buslane": true
+        },
+        {
+          "bbox": [
+            261,
+            1102,
+            488,
+            1408
+          ],
+          "conf": 0.6454260945320129,
+          "center": [
+            374,
+            1255
+          ],
+          "in_buslane": true
+        },
+        {
+          "bbox": [
+            1991,
+            542,
+            2130,
+            729
+          ],
+          "conf": 0.6117162704467773,
+          "center": [
+            2060,
+            635
+          ],
+          "in_buslane": true
+        },
+        {
+          "bbox": [
+            2406,
+            135,
+            2524,
+            314
+          ],
+          "conf": 0.581686794757843,
+          "center": [
+            2465,
+            224
+          ],
+          "in_buslane": true
+        },
+        {
+          "bbox": [
+            1628,
+            792,
+            1820,
+            1040
+          ],
+          "conf": 0.5805741548538208,
+          "center": [
+            1724,
+            916
+          ],
+          "in_buslane": true
+        },
+        {
+          "bbox": [
+            2248,
+            132,
+            2324,
+            267
+          ],
+          "conf": 0.4924888014793396,
+          "center": [
+            2286,
+            199
+          ],
+          "in_buslane": true
+        },
+        {
+          "bbox": [
+            1893,
+            334,
+            2052,
+            539
+          ],
+          "conf": 0.4834112226963043,
+          "center": [
+            1972,
+            436
+          ],
+          "in_buslane": true
+        }
+      ],
+      "polygon": [
+        [
+          0,
+          0
+        ],
+        [
+          2870,
+          0
+        ],
+        [
+          2870,
+          1614
+        ],
+        [
+          0,
+          1614
+        ]
+      ],
+      "image_width": 2871,
+      "image_height": 1615,
+      "image_name": "60fcf2bc232dde773e31b132c805a22d.jpg"
+    }
+  },
+  {
+    "timestamp": "2026-01-29T03:50:30.973136",
+    "image": "60fcf2bc232dde773e31b132c805a22d.jpg",
+    "stats": {
+      "total_motorcycles": 7,
+      "in_buslane": 7,
+      "violation": true,
+      "detections": [
+        {
+          "bbox": [
+            992,
+            798,
+            1169,
+            1058
+          ],
+          "conf": 0.6524456739425659,
+          "center": [
+            1080,
+            928
+          ],
+          "in_buslane": true
+        },
+        {
+          "bbox": [
+            261,
+            1102,
+            488,
+            1408
+          ],
+          "conf": 0.6454260945320129,
+          "center": [
+            374,
+            1255
+          ],
+          "in_buslane": true
+        },
+        {
+          "bbox": [
+            1991,
+            542,
+            2130,
+            729
+          ],
+          "conf": 0.6117162704467773,
+          "center": [
+            2060,
+            635
+          ],
+          "in_buslane": true
+        },
+        {
+          "bbox": [
+            2406,
+            135,
+            2524,
+            314
+          ],
+          "conf": 0.581686794757843,
+          "center": [
+            2465,
+            224
+          ],
+          "in_buslane": true
+        },
+        {
+          "bbox": [
+            1628,
+            792,
+            1820,
+            1040
+          ],
+          "conf": 0.5805741548538208,
+          "center": [
+            1724,
+            916
+          ],
+          "in_buslane": true
+        },
+        {
+          "bbox": [
+            2248,
+            132,
+            2324,
+            267
+          ],
+          "conf": 0.4924888014793396,
+          "center": [
+            2286,
+            199
+          ],
+          "in_buslane": true
+        },
+        {
+          "bbox": [
+            1893,
+            334,
+            2052,
+            539
+          ],
+          "conf": 0.4834112226963043,
+          "center": [
+            1972,
+            436
+          ],
+          "in_buslane": true
+        }
+      ],
+      "polygon": [
+        [
+          0,
+          0
+        ],
+        [
+          2870,
+          0
+        ],
+        [
+          2870,
+          1614
+        ],
+        [
+          0,
+          1614
+        ]
+      ],
+      "image_width": 2871,
+      "image_height": 1615,
+      "image_name": "60fcf2bc232dde773e31b132c805a22d.jpg"
+    }
+  }
+]

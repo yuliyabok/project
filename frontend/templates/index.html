@@ -1,0 +1,314 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Детекция мотоциклов на полосах для общественного транспорта</title>
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+  <div class="page">
+    <header class="hero">
+      <div class="hero-text">
+        <h1>Детекция мотоциклов на полосах для общественного транспорта</h1>
+        <p>Детекция мотоциклов на полосах для общественного транспорта позволяет определить, находятся ли мотоциклы в специально выделенных полосах.</p>
+      </div>
+    </header>
+
+    <section class="panel">
+      <div class="button-row">
+        <form action="/detect" method="post" enctype="multipart/form-data" class="upload-form">
+          <label class="upload">
+            <input type="file" name="file" accept="image/*" required>
+            <span>Загрузить изображение</span>
+          </label>
+          <button type="submit">Обработать изображение</button>
+        </form>
+
+        <form action="/detect" method="post" enctype="multipart/form-data" class="upload-form">
+          <label class="upload">
+            <input type="file" name="file" accept="video/*" required>
+            <span>Загрузить видео</span>
+          </label>
+          <button type="submit">Обработать видео</button>
+        </form>
+      </div>
+
+      <div class="stream">
+        <form action="/detect" method="post" class="stream-form">
+          <input type="url" name="stream_url" placeholder="Введите URL потока (RTSP/HTTP)" />
+          <button type="submit" class="ghost">Обработка</button>
+        </form>
+        <p class="hint">Введите URL потока для обработки.</p>
+      </div>
+
+      <div class="export-row">
+        <a class="ghost" href="/export/history.json">Сохранить историю (JSON)</a>
+        <a class="ghost" href="/export/history.xlsx">Отчет (Excel)</a>
+        <a class="ghost" href="/export/history.pdf">Отчет (PDF)</a>
+      </div>
+
+      {% if error %}
+        <div class="error">{{ error }}</div>
+      {% endif %}
+      {% if info %}
+        <div class="info">{{ info }}</div>
+      {% endif %}
+
+      <div class="live-preview" id="livePreview" hidden>
+        <h2>Предпросмотр</h2>
+        <img id="previewImage" class="preview" alt="preview" hidden>
+        <video id="previewVideo" class="preview" controls hidden></video>
+      </div>
+    </section>
+
+    <section class="results" id="results">
+      {% if result_image %}
+        <div class="card">
+          <h2>Результат (Изображение)</h2>
+          <div class="image-wrap">
+            <img id="resultImage" src="{{ result_image }}" alt="result" class="preview" data-orig-w="{{ stats.image_width }}" data-orig-h="{{ stats.image_height }}" data-polygon="{{ stats.polygon|tojson }}">
+            <canvas id="polygonCanvas"></canvas>
+          </div>
+          <div class="poly-actions">
+            <form action="/detect" method="post" class="polygon-form">
+              <input type="hidden" name="image_name" value="{{ stats.image_name }}">
+              <input type="hidden" name="polygon_json" class="polygon-input">
+              <button type="submit">Сохранить полигон точек полосы для общественного транспорта</button>
+            </form>
+            <form action="/save_polygon" method="post" class="polygon-form">
+              <input type="hidden" name="polygon_json" class="polygon-input">
+             
+            </form>
+          </div>
+         
+        </div>
+      {% endif %}
+
+      {% if result_video %}
+        <div class="card">
+          <h2>Результат (видео)</h2>
+          <video class="preview" controls preload="metadata">
+            <source src="{{ result_video }}">
+            Ваш браузер не поддерживает воспроизведение видео.
+          </video>
+        </div>
+      {% endif %}
+
+      {% if stats %}
+        <div class="card stats">
+          <h2>Результаты</h2>
+          <div class="stat-grid">
+            <div class="stat">
+              <div class="label">Всего мотоциклов</div>
+              <div class="value">{{ stats.total_motorcycles }}</div>
+            </div>
+            <div class="stat">
+              <div class="label">В полосе</div>
+              <div class="value">{{ stats.in_buslane }}</div>
+            </div>
+            {% if stats.total_frames is defined %}
+            <div class="stat">
+              <div class="label">Всего кадров</div>
+              <div class="value">{{ stats.total_frames }}</div>
+            </div>
+            {% endif %}
+          </div>
+        </div>
+      {% endif %}
+    </section>
+  </div>
+
+  <script>
+    const inputs = document.querySelectorAll('input[type="file"]');
+    const live = document.getElementById('livePreview');
+    const img = document.getElementById('previewImage');
+    const vid = document.getElementById('previewVideo');
+
+    function resetPreview() {
+      img.hidden = true;
+      vid.hidden = true;
+      vid.pause();
+      vid.removeAttribute('src');
+      img.removeAttribute('src');
+    }
+
+    inputs.forEach((input) => {
+      input.addEventListener('change', (e) => {
+        const file = e.target.files && e.target.files[0];
+        if (!file) return;
+
+        resetPreview();
+        live.hidden = false;
+        const url = URL.createObjectURL(file);
+
+        if (file.type.startsWith('video/')) {
+          vid.src = url;
+          vid.hidden = false;
+        } else if (file.type.startsWith('image/')) {
+          img.src = url;
+          img.hidden = false;
+        }
+      });
+    });
+  </script>
+
+  <div class="loader-overlay" id="loaderOverlay" hidden>
+    <div class="loader-card">
+      <div class="spinner"></div>
+      <div class="loader-text">Подождите... ожидайте загрузку.</div>
+    </div>
+  </div>
+
+  <script>
+    const forms = document.querySelectorAll('form.upload-form');
+    const loader = document.getElementById('loaderOverlay');
+
+    function showLoader() {
+      if (loader) {
+        loader.hidden = false;
+      }
+    }
+
+    forms.forEach((f) => {
+      f.addEventListener('submit', () => {
+        showLoader();
+      });
+    });
+  </script>
+
+  <script>
+    const imgEl = document.getElementById('resultImage');
+    const canvas = document.getElementById('polygonCanvas');
+    const polygonInputs = document.querySelectorAll('.polygon-input');
+
+    if (imgEl && canvas) {
+      const ctx = canvas.getContext('2d');
+      let points = [];
+      let dragging = -1;
+      let selected = -1;
+
+      function toDisplay(p) {
+        const scaleX = imgEl.dataset.origW / imgEl.clientWidth;
+        const scaleY = imgEl.dataset.origH / imgEl.clientHeight;
+        return { x: p[0] / scaleX, y: p[1] / scaleY };
+      }
+
+      function toOriginal(x, y) {
+        const scaleX = imgEl.dataset.origW / imgEl.clientWidth;
+        const scaleY = imgEl.dataset.origH / imgEl.clientHeight;
+        const ox = Math.max(0, Math.min(imgEl.dataset.origW, x * scaleX));
+        const oy = Math.max(0, Math.min(imgEl.dataset.origH, y * scaleY));
+        return [Math.round(ox), Math.round(oy)];
+      }
+
+      function resizeCanvas() {
+        canvas.width = imgEl.clientWidth;
+        canvas.height = imgEl.clientHeight;
+      }
+
+      function updateInputs() {
+        const val = JSON.stringify(points);
+        polygonInputs.forEach((el) => { el.value = val; });
+      }
+
+      function draw() {
+        ctx.clearRect(0, 0, canvas.width, canvas.height);
+        if (!points.length) return;
+        const displayPts = points.map(toDisplay);
+
+        ctx.strokeStyle = '#00ff66';
+        ctx.lineWidth = 2;
+        ctx.beginPath();
+        ctx.moveTo(displayPts[0].x, displayPts[0].y);
+        for (let i = 1; i < displayPts.length; i++) {
+          ctx.lineTo(displayPts[i].x, displayPts[i].y);
+        }
+        ctx.closePath();
+        ctx.stroke();
+
+        displayPts.forEach((p, idx) => {
+          ctx.fillStyle = idx === selected ? '#ffd166' : '#00ff66';
+          ctx.beginPath();
+          ctx.arc(p.x, p.y, 6, 0, Math.PI * 2);
+          ctx.fill();
+        });
+
+        updateInputs();
+      }
+
+      function initPoints() {
+        try {
+          points = JSON.parse(imgEl.dataset.polygon || '[]');
+        } catch (e) {
+          points = [];
+        }
+        if (!points.length) {
+          const w = Number(imgEl.dataset.origW);
+          const h = Number(imgEl.dataset.origH);
+          points = [[0,0],[w,0],[w,h],[0,h]];
+        }
+        updateInputs();
+      }
+
+      function hitTest(x, y) {
+        const displayPts = points.map(toDisplay);
+        for (let i = 0; i < displayPts.length; i++) {
+          const dx = displayPts[i].x - x;
+          const dy = displayPts[i].y - y;
+          if (Math.sqrt(dx*dx + dy*dy) <= 10) return i;
+        }
+        return -1;
+      }
+
+      imgEl.addEventListener('load', () => {
+        resizeCanvas();
+        initPoints();
+        draw();
+      });
+      window.addEventListener('resize', () => {
+        resizeCanvas();
+        draw();
+      });
+
+      canvas.addEventListener('mousedown', (e) => {
+        const rect = canvas.getBoundingClientRect();
+        const x = e.clientX - rect.left;
+        const y = e.clientY - rect.top;
+        const hit = hitTest(x, y);
+        if (hit >= 0) {
+          selected = hit;
+          dragging = hit;
+        } else {
+          points.push(toOriginal(x, y));
+          selected = points.length - 1;
+        }
+        draw();
+      });
+      window.addEventListener('mouseup', () => { dragging = -1; });
+      window.addEventListener('mousemove', (e) => {
+        if (dragging < 0) return;
+        const rect = canvas.getBoundingClientRect();
+        const x = e.clientX - rect.left;
+        const y = e.clientY - rect.top;
+        points[dragging] = toOriginal(x, y);
+        draw();
+      });
+
+      window.addEventListener('keydown', (e) => {
+        if (e.key === 'Delete' && selected >= 0 && points.length > 3) {
+          points.splice(selected, 1);
+          selected = -1;
+          draw();
+        }
+      });
+
+      if (imgEl.complete) {
+        resizeCanvas();
+        initPoints();
+        draw();
+      }
+    }
+  </script>
+</body>
+</html>
